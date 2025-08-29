@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hostel-mate/static/css/main.e36e3498.css",
+    "main.js": "/hostel-mate/static/js/main.9a8f9051.js",
+    "static/js/453.997bbd0b.chunk.js": "/hostel-mate/static/js/453.997bbd0b.chunk.js",
+    "index.html": "/hostel-mate/index.html",
+    "main.e36e3498.css.map": "/hostel-mate/static/css/main.e36e3498.css.map",
+    "main.9a8f9051.js.map": "/hostel-mate/static/js/main.9a8f9051.js.map",
+    "453.997bbd0b.chunk.js.map": "/hostel-mate/static/js/453.997bbd0b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e36e3498.css",
+    "static/js/main.9a8f9051.js"
+  ]
+}
